@@ -12,5 +12,6 @@ public class BoxWeight extends Box {
         // used to initialise value present in parent class
 
         this.weight = weight;
+//        System.out.println(super.weight);  // this will print 0.0 because it is refering parent class weight
     }
 }

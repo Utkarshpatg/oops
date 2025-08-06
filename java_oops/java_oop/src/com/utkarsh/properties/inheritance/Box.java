@@ -4,6 +4,7 @@ public class Box {
     double l;
     double h;
     double w;
+//    double weight = 0;
     Box() {
         this.l = -1;
         this.h = -1;
