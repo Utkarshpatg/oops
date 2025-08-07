@@ -5,6 +5,10 @@ public class Box {
     double h;
     double w;
 //    double weight = 0;
+
+    static void greeting(){
+        System.out.println("hey, i am in box. greetings");
+    }
     Box() {
         this.l = -1;
         this.h = -1;
