@@ -1,4 +1,4 @@
-package com.utkarsh.properties.inheritance;
+package oop.properties.inheritance;
 
 public class BoxWeight extends Box {
     double weight;

@@ -1,4 +1,4 @@
-package com.utkarsh.properties.polymorphism;
+package oop.properties.polymorphism;
 
 public class Number {
     double sum (double a ,int b){

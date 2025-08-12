@@ -1,4 +1,4 @@
-package com.utkarsh.properties.polymorphism;
+package oop.properties.polymorphism;
 
 public class Circle extends Shapes{
     // this will runwhen obj of circle is created

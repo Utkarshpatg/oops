@@ -1,4 +1,4 @@
-package com.utkarsh.properties.inheritance;
+package oop.properties.inheritance;
 
 public class Box {
     double l;

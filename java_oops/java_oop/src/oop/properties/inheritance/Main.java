@@ -1,4 +1,4 @@
-package com.utkarsh.properties.inheritance;
+package oop.properties.inheritance;
 
 public class Main {
     public static void main(String[] args) {
